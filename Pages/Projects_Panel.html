@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <link rel="icon" type="image/ico" href="afavicon.ico">
+    <meta charset="utf-8">
+    <title>Mult-e-Tool: Projects Panel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src = "../JavaScript/Navigation_Bar.js"></script>
+    <script src = "../JavaScript/Projects_Panel.js"></script>
+    <link rel="stylesheet" href="../Stylesheets/Resistor_Calculator.css">
+    <link rel="stylesheet" href="../Stylesheets/Highlight_Configuration.css">
+    <link rel="stylesheet" href="../Stylesheets/Top_Bar.css">
+    <link rel="stylesheet" href="../Stylesheets/Projects_Panel.css">
+    <link rel="stylesheet" href="../Stylesheets/List.css">
+  </head>
+  
+  <body>
+    <div id = "Mobile_Menu">
+      <div class="Drop_Down_Menu">
+        <button class = "Slide_Menu_Button" type="button">≡
+        </button>
+          <div class="Drop_Down_Content_Wrapper">
+            <a href="../index.html">About</a>
+            <a href="./Resistor_Calculator.html">Resistor Calculator</a>
+            <a href="./Resistor_List_Maker.html">Resistor List Maker</a>
+            <a href="./Capacitor_Calculator.html">Capacitor Calculator</a>
+            <a href="./Digital_Logic_Gates.html">Digital Logic Gates</a>
+          </div>
+      </div>
+    </div>
+
+  <div class="Top_Bar">
+    <button id = "Menu_Button_1" class = "Menu_Buttons">Resistor<br>Calculator</button>
+    <button id = "Menu_Button_2" class = "Menu_Buttons">Digital<br>Logic Gates</button>
+    <button id = "Menu_Button_3" class = "Menu_Buttons">Mult-e-Tool</button>
+    <button id = "Menu_Button_4" class = "Menu_Buttons">Capacitor<br>Calculator</button>
+    <button id = "Menu_Button_5" class = "Menu_Buttons">Resistor<br>List Maker</button>
+    <div class="Arrow"></div>
+    <div class="Bottom_Bar"></div>
+  </div>
+
+<div id="Top_Panel">
+  <div id="Project_List_Panel" class="Panels">
+    <div id="List_Wrapper">
+      <div id="Project_List">
+        <!-- <li id="Project_1" class="Project_Rows"><label class="Project_Label_Containers">1.</label><label class="=">Test</label><div class="Edit_Button">✎</div><div class="Open_Button">Open</div></li> -->
+
+      </div>
+    </div>
+    <div id="Projects_Label" for="Projects_Panel">Projects</div>
+  </div>
+  
+  <div id="Summary_Panel" class="Panels">
+    <div id="Control_Panel" class="Panels">
+      <div id="Add_Projects_Container">
+        <div class="Control_Panel_Label">Control Panel</div>
+        <button class="Control_Buttons" id="Account_Settings_Button" type="button" name="button"><label class="Control_Button_Labels">Account<br>Settings</label></button>
+        <button class="Control_Buttons" id="Logout_Button" type="button" name="button"><label class="Control_Button_Labels">Save and<br>Logout</label></button>
+      </div>
+    </div>
+  </div>
+  
+  <div id="Control_Panel" class="Panels">
+      <div id="Add_Projects_Container">
+        <div id="Project_Count_Label" class="Control_Panel_Label">Project Count: 0</div>
+        <button class="Control_Buttons" id="New_Project_Button" type="button" name="button"><label class="Control_Button_Labels">New Project</label></button>
+        <button class="Control_Buttons" id="Trash_Button" type="button" name="button"><label class="Control_Button_Labels">Trash</label></button>
+      </div>
+  </div>
+</div>
+
+<div id="Modal_Backdrop">
+<div id="Rename_Modal">
+  <div id="Close_Button">×</div>
+  <label id="Rename_Modal_Title" for="Rename_Modal_Title">Set Project Name</label>
+  <input id="Project_Name_Field" type="text" name="Project_Name" placeholder="▶︎ Project Name" contenteditable="true">
+  <label id="Error_Message_Label" for="Error">Name Already Used</label>
+  <button id="OK_Button" type="button" name="button">OK</button>
+</div>
+</div>
+
+
+  </body>
+</html>
+
+
+
+
+
+
+
