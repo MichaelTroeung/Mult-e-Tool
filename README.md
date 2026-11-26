@@ -23,7 +23,7 @@ Convert capacitor codes to capacitance values and vice-versa.
 
 [<img src="./Preview Images/Capacitor Calculator Devices.png" width = "1000">](https://michaeltr7.github.io/Mult-e-Kit/Pages/Capacitor_Calculator.html)
 
-## [Digital Logic Gates](https://michaeltroeung.github.io/Mult-e-Kit/Pages/Digital_Logic_Gates.html)
+## [Digital Logic Gates](https://michaeltroeung.github.io/Mult-e-Tool/Pages/Digital_Logic_Gates.html)
 Interact with the logic gates by pressing the LEDs and analyze how the truth table and output updates.
 
 [<img src="./Preview Images/Digital Logic Gates Devices.png" width = "1000">](https://michaeltr7.github.io/Mult-e-Kit/Pages/Digital_Logic_Gates.html)
