@@ -72,8 +72,9 @@ for(Gate_Index = 0; Gate_Index < Gate_Types.length; Gate_Index++){
 }
 
 // document.getElementById('AND_Gate_Face').click();
-console.log(document.getElementById('AND_Gate_Face'))
-document.getElementById('AND_Gate_Face').classList.toggle('Open_Eyes');
+// console.log(document.getElementById('AND_Gate_Face'))
+// document.getElementById('AND_Gate_Face').classList.toggle('Open_Eyes');
+Face_Pressed();
 }
 
 function Update_AND_Gate(){
