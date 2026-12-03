@@ -70,6 +70,10 @@ for(Gate_Index = 0; Gate_Index < Gate_Types.length; Gate_Index++){
   Initial_States[4].classList.add('Light_Up_Value');
   }
 }
+
+// document.getElementById('AND_Gate_Face').click();
+console.log(document.getElementById('AND_Gate_Face'))
+document.getElementById('AND_Gate_Face').classList.toggle('Open_Eyes');
 }
 
 function Update_AND_Gate(){
