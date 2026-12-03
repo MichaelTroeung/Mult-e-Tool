@@ -76,7 +76,7 @@
 
 .Slide_Menu_Button{
   display: block;
-  position: fixed;
+  position: absolute;
   background-color: rgb(25,25,25);
   top: 0px;
   left: 0px;
@@ -91,6 +91,7 @@
   transition: background-color 0.2s linear;
   font-size: 50px;
   color: rgb(170,170,170);
+  line-height: 0.5em;
 }
 
 .Slide_Menu_Button_Mobile{
